@@ -1,5 +1,4 @@
 # Context-Aware Threat Detection System v3.0
-
 ## Browser alert dashboard
 
 **Live frontend:** [sentinel-edge-monitor.vercel.app](https://sentinel-edge-monitor.vercel.app)
